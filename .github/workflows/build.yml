@@ -1,0 +1,39 @@
+name: build
+on:
+  workflow_dispatch:        # runs only when you press "Run workflow"
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-22.04, name: linux-x86_64, out: dist/SangerForge}
+          - {os: windows-latest, name: windows-x86_64, out: dist/SangerForge.exe}
+          - {os: macos-latest, name: macos-apple-silicon, out: dist/SangerForge-mac.zip}
+          - {os: macos-15-intel, name: macos-intel, out: dist/SangerForge-mac.zip}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libxkbcommon-x11-0 libxcb-cursor0 libfontconfig1 libdbus-1-3
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - run: python -m PyInstaller --noconfirm packaging/sangerforge.spec
+      - if: runner.os == 'Linux'
+        run: QT_QPA_PLATFORM=offscreen dist/SangerForge --smoke-test
+      - if: runner.os == 'macOS'
+        run: |
+          dist/SangerForge.app/Contents/MacOS/SangerForge --smoke-test
+          cd dist && ditto -c -k --keepParent SangerForge.app SangerForge-mac.zip
+      - if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $p = Start-Process dist/SangerForge.exe -ArgumentList "--smoke-test" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { exit 1 }
+      - uses: actions/upload-artifact@v7
+        with:
+          name: SangerForge-${{ matrix.name }}
+          path: ${{ matrix.out }}
