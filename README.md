@@ -4,10 +4,10 @@ Initial release of SangerForge with prebuilt downloads for Linux, macOS, and Win
 
 | Platform | Download |
 |---|---|
-| Linux x86_64 | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-linux-x86_64) |
- Windows x86_64 | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-windows-x86_64) |
-| macOS Apple Silicon | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-macos-apple-silicon) |
-| macOS Intel | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-macos-intel) |
+| Windows x86_64 | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge.exe) |
+| Linux x86_64 | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge) |
+| macOS Apple Silicon | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-mac_M.zip) |
+| macOS Intel | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-mac_intel.zip) |
 
 
 ## Run from source
