@@ -1,5 +1,14 @@
 # SangerForge 1.0.0
 Offline Sanger read assembler and contig builder (English / বাংলা).
+Initial release of SangerForge with prebuilt downloads for Linux, macOS, and Windows.
+
+| Platform | Download |
+|---|---|
+| Linux x86_64 | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-linux-x86_64) |
+ Windows x86_64 | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-windows-x86_64) |
+| macOS Apple Silicon | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-macos-apple-silicon) |
+| macOS Intel | [Download](https://github.com/Arittra95/SangerForge/releases/download/v1.0.0/SangerForge-macos-intel) |
+
 
 ## Run from source
 ```bash
