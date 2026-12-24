@@ -19,11 +19,6 @@ On Ubuntu, install `sudo apt install libxcb-cursor0` before running or building 
 PyInstaller cannot cross-compile. To build all of them without owning a Mac or a Windows PC,
 push this folder to GitHub, open **Actions > build > Run workflow**, and download the artifacts.
 
-A Linux binary runs on systems with the same or a newer glibc than the build machine, so release
-the one built by GitHub Actions (Ubuntu 22.04). The programs are not code-signed: Windows shows
-SmartScreen (More info > Run anyway); on macOS, open it once, then allow it under
-System Settings > Privacy & Security > Open Anyway.
-
 If the build misbehaves inside `developer` because of other packages, use a clean environment:
 `conda create -n sangerforge python=3.12 && conda activate sangerforge`.
 
@@ -31,7 +26,7 @@ If the build misbehaves inside `developer` because of other packages, use a clea
 system Python, which avoids conda library clashes inside the program.
 
 ## Use
-1. Choose paired or single mode and load files (or drag them onto the window), or paste sequence.
+1. Choose **paired** or **single** mode and load files (or drag them onto the window), or paste sequence.
 2. Press **Assemble contig**.
 3. Click flags, check the peaks, override if needed, then copy or save.
 
