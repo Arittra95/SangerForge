@@ -50,23 +50,21 @@ Biopython test suite.
 
 ## Citation
 
-[![DOI](https://zenodo.org)](https://doi.org)
-[![ORCID](https://shields.io)](https://orcid.org)
+If you use **SangerForge** in your research, please cite the archived release:
 
-If you use **SangerForge** in your research, please cite it as:
-
-> Bhattacharjee, A. (2026). *SangerForge: Desktop Sanger Sequence Assembler* (v1.0.1). Zenodo. https://doi.org
+> Bhattacharjee, A. (2026). *SangerForge: Desktop Sanger Sequence Assembler* (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25623871
 
 ### BibTeX
+
 ```bibtex
 @software{bhattacharjee_2026_sangerforge,
-  author       = {Bhattacharjee, Arittra},
-  title        = {{SangerForge: Desktop Sanger Sequence Assembler}},
-  year         = 2026,
-  publisher    = {Zenodo},
-  version      = {v1.0.1},
-  doi          = {10.5281/zenodo.25623871},
-  url          = {https://github.com/Arittra95/SangerForge}
+  author    = {Bhattacharjee, Arittra},
+  title     = {{SangerForge: Desktop Sanger Sequence Assembler}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.1},
+  doi       = {10.5281/zenodo.25623871},
+  url       = {https://github.com/Arittra95/SangerForge}
 }
 ```
 
