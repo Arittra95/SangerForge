@@ -3,10 +3,10 @@ message: "If you use this software, please cite it as below."
 title: "SangerForge: Desktop Sanger Sequence Assembler"
 version: "v1.0.1"
 date-released: 2026-12-25
-doi: "10.5281/zenodo.XXXXXXX"
-url: "https://github.com"
+doi: "10.5281/zenodo.25623871"
+url: "https://github.com/Arittra95/SangerForge"
 authors:
   - family-names: "Bhattacharjee"
-    given-names: "Arittra Bhattacharjee"
-    orcid: "https://orcid.org/0000-0000-0000-0000"
+    given-names: "Arittra"
+    orcid: "https://orcid.org/0000-0001-6019-3797"
 
