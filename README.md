@@ -1,4 +1,6 @@
 # SangerForge 1.0.0
+Website here: https://arittra95.github.io/SangerForge/
+
 Offline Sanger read assembler and contig builder (English / বাংলা).
 Initial release of SangerForge with prebuilt downloads for Linux, macOS, and Windows.
 
